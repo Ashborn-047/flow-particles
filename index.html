@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmonious Flow - Digital Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="gallery-wall">
+        <!-- Canvas resolution set by JS -->
+        <canvas id="canvas"></canvas>
+
+        <div id="rec-indicator">
+            <div class="dot"></div> REC
+        </div>
+
+        <div id="ui-layer">
+            <div class="controls">
+                <button id="formatBtn" title="Switch Aspect Ratio">Format: 16:9</button>
+                <button id="resetBtn">Change Theme</button>
+                <button id="recordBtn" class="primary">Start Recording</button>
+            </div>
+            <div class="meta-info" id="patternName">Theme: Nebula</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
